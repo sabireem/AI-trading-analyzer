@@ -1,0 +1,92 @@
+name: trading_app
+description: "A cross-platform trading app with Kite API and Gemini AI integration"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # HTTP & API
+  dio: ^5.4.0
+  http: ^1.1.2
+  web_socket_channel: ^2.4.0
+  
+  # Google Gemini AI
+  google_generative_ai: ^0.2.2
+  
+  # Storage & Cache
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # UI Components
+  flutter_spinkit: ^5.2.0
+  shimmer: ^3.0.0
+  pull_to_refresh: ^2.0.0
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.9
+  
+  # Charts
+  fl_chart: ^0.65.0
+  syncfusion_flutter_charts: ^24.1.41
+  
+  # Platform Integration
+  url_launcher: ^6.2.2
+  webview_flutter: ^4.4.2
+  permission_handler: ^11.1.0
+  local_auth: ^2.1.7
+  
+  # Notifications
+  flutter_local_notifications: ^16.3.0
+  
+  # Utilities
+  intl: ^0.19.0
+  json_annotation: ^4.8.1
+  equatable: ^2.0.5
+  logger: ^2.0.2
+  
+  # Encryption & Security
+  flutter_secure_storage: ^9.0.0
+  crypto: ^3.0.3
+  
+  # Environment Variables
+  flutter_dotenv: ^5.1.0
+  
+  # Responsive Design
+  responsive_framework: ^1.1.1
+  flutter_screenutil: ^5.9.0
+  
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  hive_generator: ^2.0.1
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - .env
+    - assets/images/
+    - assets/icons/
+  
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
